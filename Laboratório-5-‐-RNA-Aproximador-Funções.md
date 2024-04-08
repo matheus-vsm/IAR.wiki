@@ -158,3 +158,52 @@ Média = 616.9933546287291 <br> <br>
 
 ***
 ## Teste 5
+Problema 1 – Teste 5 <br> <br>
+3838.6524771179793 <br>
+4732.157381950499 <br>
+3522.0233510278504 <br>
+3522.4714880545903 <br>
+3523.8600280886285 <br>
+3214.6200140938545 <br>
+2293.767051509465 <br>
+2007.1202975903625 <br>
+1679.673096030787 <br>
+2006.5944221402963 <br>
+Desvio padrão do erro final = 1679.673096030787 <br>
+Média = 3034.09 <br> <br>
+![teste5problema1codigo](https://github.com/matheus-vsm/IAR/assets/81196224/49691bd4-afba-42d4-9917-a868dab8cc9f)
+![teste5problema1](https://github.com/matheus-vsm/IAR/assets/81196224/27b71c93-6cf0-4de5-9759-12f20b008101)
+
+***
+Problema 2 – Teste 5 <br> <br>
+2003.0829152333085 <br>
+1387.7792294160763 <br>
+2002.7685374405953 <br>
+2289.6088710214276 <br>
+2003.4850555109683 <br>
+1813.5643268856941 <br>
+2307.6612312567677 <br>
+1867.3398887122065 <br>
+2311.8112365445548 <br>
+2433.1644422178560 <br>
+Desvio padrão do erro final = 1387.7792294160763 <br>
+Média = 2042.03 <br> <br>
+![teste5problema2codigo](https://github.com/matheus-vsm/IAR/assets/81196224/089c35a2-aefa-4d88-9229-407dfe9a65bf)
+![teste5problema2](https://github.com/matheus-vsm/IAR/assets/81196224/8d9abb25-91b3-4880-8292-9c2817b557c4)
+
+***
+Problema 3 – Teste 5 <br> <br>
+4076.678204438824 <br>
+3755.0150381416606 <br>
+3732.495337384911 <br> 
+2949.9514398138167 <br>
+4113.895233829292 <br>
+2539.8392157638677 <br>
+3786.202479159297 <br>
+3221.1479619738807 <br>
+2898.1869588240015 <br>
+3186.7494936081534 <br>
+Desvio padrão do erro final = 2539.8392157638677 <br>
+Média = 3426.02 <br> <br>
+![teste5problema3codigo](https://github.com/matheus-vsm/IAR/assets/81196224/a5cf0295-66b9-46a3-8b42-7d8f4a007549)
+![teste5problema3](https://github.com/matheus-vsm/IAR/assets/81196224/1c873d63-dc5d-4d3a-b758-8964a36c6308)
