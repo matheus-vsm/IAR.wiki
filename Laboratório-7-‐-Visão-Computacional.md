@@ -1,3 +1,6 @@
+#### Matheus Venâncio Scomparim - R.A: 22.121.063-6 <br>
+#### Gustavo Leite Bueno de Oliveira - R.A: 22.121.057-8 <br>
+
 # Resultados da Imagem “GIRAFA.jpeg”:
 ![image](https://github.com/matheus-vsm/IAR/assets/81196224/f2234a49-9241-43a5-9c86-490e996e1065)
 ![image](https://github.com/matheus-vsm/IAR/assets/81196224/32c823c3-12a5-4a59-bf7c-db3bc67bb0ff)
